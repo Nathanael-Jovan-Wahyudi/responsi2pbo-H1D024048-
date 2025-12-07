@@ -1,7 +1,16 @@
 class UjiPengguna {
     public static void main(String[] args) {
-        // Buat objek pengguna dan isi datanya sesuai data uji coba
-        // Panggil method tampilInfo
-        // Tampilkan demonstrasi tentang konstanta final
+        // Buat objek pengguna dengan data uji coba
+        Pengguna p = new Pengguna(25, 60.0, 170.0);
+
+        // Panggil method tampilInfo untuk menampilkan semua informasi
+        p.tampilInfo();
+
+        // Demonstrasi tentang konstanta final
+        System. out.println("\n--- Demonstrasi Konstanta Final ---");
+        System.out.println("Nilai faktor aktivitas: " + p.faktorAktivitas);
+        System.out.println("Faktor aktivitas bersifat final (konstan)");
+        System.out.println("Artinya nilai ini tidak bisa diubah setelah diinisialisasi");
+        p.faktorAktivitas = 1.5; // Tes error
     }
 }

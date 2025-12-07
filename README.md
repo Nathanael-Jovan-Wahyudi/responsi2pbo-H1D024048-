@@ -1,9 +1,9 @@
 # Responsi 2 - Praktikum Pemrograman Berorientasi Objek
 
-**Dibuat oleh:** [Nama Anda]  
-**NIM:** [NIM Anda]  
-**Shift Baru:** [Shift Anda]    
-**Shift KRS:** [Shift Anda]
+**Dibuat oleh:** Nathanael Jovan Wahyudi  
+**NIM:** H1D024048  
+**Shift Baru:** B    
+**Shift KRS:** A
 
 ---
 
